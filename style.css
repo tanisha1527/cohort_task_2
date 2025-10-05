@@ -6,7 +6,7 @@
 html,
 body {
   height: 100%;
-  font-family: Arial, sans-serif;
+  width: 100%;
 }
 
 @font-face {
@@ -14,39 +14,34 @@ body {
     src: url(./Crafter\ Signature\ Serif.ttf);
 }
 
-.container {
-  height: 100%; 
-  background: url("background_img.png") center/cover no-repeat; 
-}
-
-.hero-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.hero-section {
     height: 100%;
+    width: 100%;
+    background-image: url(/background_img.png);
+    background-size: cover;
+    background-position: center;
     text-align: center;
-    background: rgba(0, 0, 0, 0.5);
+    padding: 300px 80px;
 }
 
-.hero-content h1 {
-    font-size: 100px;
-    margin-bottom: 30px;
-    font-family: font;
-    text-transform: uppercase;
-    color: #fff;
+h1 {
+   font-size: 100px;
+   font-family: font;
+   color: #fff;
+   font-weight: 100;
 }
 
-.cta-button {
-    padding: 15px 30px;
-    font-size: 20px;
-    color: #fff;
-    background-color: rgb(50, 188, 188);
-    text-decoration: none;
-    border-radius: 8px;
-    cursor: pointer;
+button {
+   font-size: 20px;
+   padding: 15px 30px;
+   margin-top: 20px;
+   color: white;
+   background-color: rgb(41, 191, 191);
+   border-radius: 8px;
+   border: none;
 }
 
-.cta-button:hover {
-    background-color: rgb(228, 129, 223);
+button:hover {
+   background-color: rgb(222, 110, 232);
+   cursor: pointer;
 }
